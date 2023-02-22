@@ -35,5 +35,25 @@ Tipos de sistemas operativos:
 * Por nodos
 * RTOS: Real Time Operating System
 
+Interrupción por timer
+* Timer: por ticks
+
+¿Cómo le proteger el CPU? -> con el timer.
 
 
+Clasificación de interrupciones:
+* Sincronicas: Timer
+* Asincronicas: Teclado
+* En ejecución: Div/0
+* Despues de ejecucion: Fault
+* Interno: Div/0
+* Externo: BMA (inturrupción del disco)
+
+PREGUNTA DE EXAMEN: ¿QUÉ PASARÍA SI SUCEDE CADA CICLO TICK?
+* Pasaría el sistema operativo en el CPU
+
+* Llamadas al sistema son generadas únicamente por el sistema operativo
+* Cada interrupción y llamada al sistema tiene un numero/código.
+* Tabla o Vector de inturrupciones en colocado en boot en memoria ram y forma parte del sistema operativo.
+* Rutina especialidad (no cambia, siempre es eso, ya seteado): Implementa la llamda al sistema (read,etc) **EXAMEN
+* Cada vez que hay un cambio de contexto cuando se pone o se quita el sistema operativo se cambia el bit de modo usuario/kernel. Si lo que se debe ejecutar se encuentra en el rango de direcciones de memoria del sistema operativo se pone en modo kernel.
