@@ -55,5 +55,9 @@ PREGUNTA DE EXAMEN: ¿QUÉ PASARÍA SI SUCEDE CADA CICLO TICK?
 * Llamadas al sistema son generadas únicamente por el sistema operativo
 * Cada interrupción y llamada al sistema tiene un numero/código.
 * Tabla o Vector de inturrupciones en colocado en boot en memoria ram y forma parte del sistema operativo.
-* Rutina especialidad (no cambia, siempre es eso, ya seteado): Implementa la llamda al sistema (read,etc) **EXAMEN
+* Rutina especialidad (no cambia, siempre es eso, ya seteado): Implementa la llamada al sistema (read,etc) **EXAMEN
 * Cada vez que hay un cambio de contexto cuando se pone o se quita el sistema operativo se cambia el bit de modo usuario/kernel. Si lo que se debe ejecutar se encuentra en el rango de direcciones de memoria del sistema operativo se pone en modo kernel.
+
+* Procesos en segundo plano: demonios (deamons)
+* Software no ejecuta software, cualquier programa se ejecuta en hardware*** EXAMEN
+* SIEMPRE DEL HARDWARE REAL AL VIRTUAL
