@@ -61,3 +61,16 @@ PREGUNTA DE EXAMEN: ¿QUÉ PASARÍA SI SUCEDE CADA CICLO TICK?
 * Procesos en segundo plano: demonios (deamons)
 * Software no ejecuta software, cualquier programa se ejecuta en hardware*** EXAMEN
 * SIEMPRE DEL HARDWARE REAL AL VIRTUAL
+
+* La región crítica es el trozo de código donde se comparten los recursos compartidos
+* Los hilos no comparten pc
+* Entre hilos se pueden compartir datos, memoria
+* El código fuente que implementa una interrupción se llama rutina especializada y se almacena en memoria principal.
+
+* Un proceso no puede esperar para siempre.
+* El problema de los semáforos es el tema de como dar prioridad a los procesos.
+
+* La concurrencia de procesos es posible por medio de quantums que cambias de manera secuencial muy rápidamente.
+* El paralelismo real no existe en arquitectura de un solo núcleo
+* Los semáforos sincronizan los procesos(cuál entra y cuál sale).
+
