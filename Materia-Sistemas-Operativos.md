@@ -74,3 +74,5 @@ PREGUNTA DE EXAMEN: ¿QUÉ PASARÍA SI SUCEDE CADA CICLO TICK?
 * El paralelismo real no existe en arquitectura de un solo núcleo
 * Los semáforos sincronizan los procesos(cuál entra y cuál sale).
 
+* Semaforos tiene up y down. Down para acceder el recurso y up para liberarlo.
+
