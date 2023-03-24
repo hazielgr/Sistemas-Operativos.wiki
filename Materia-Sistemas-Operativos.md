@@ -76,3 +76,17 @@ PREGUNTA DE EXAMEN: ¿QUÉ PASARÍA SI SUCEDE CADA CICLO TICK?
 
 * Semaforos tiene up y down. Down para acceder el recurso y up para liberarlo.
 
+* PCB: Bloque de Control de proceso (guarda todo lo relacionado a un proceso, hay 1 tabla con N pcb)
+* QUANTUM: Tiempo de proceso de ejecucion que tiene cada proceso en cpu 
+* Los hilos no puede compartir SP: STACK POINTER
+* El problema de los semáforos es Starvation
+
+* Los procesos no tienen jerarquia en windows.
+* El dispatcher cambia el pc (colocar procesos en el cpu).
+
+
+* FCFS: Fisrt Come First Served
+* SJF: Shortest job first. (Ofrece el mejor tiempo de respuesto pero SOLO CUANDO todos los trabajos están disponibles al mismo tiempo).
+
+
+
