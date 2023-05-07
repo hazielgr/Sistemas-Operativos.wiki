@@ -4,3 +4,4 @@
 
 * Se elimina totalmente la fragmentación externa, pero la interna no por la ultima pagina.
 * El sistema operativo va a tener 2 tablas: 1 con los procesos y otra con el rango de estos.
+* 
